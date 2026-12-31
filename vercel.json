@@ -7,7 +7,18 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://clubs.socis.ca/projects",
+      "has": [
+        {
+          "type": "host",
+          "value": "dev-initiatives-socisuofg.vercel.app"
+        }
+      ],
+      "destination": "https://dev-clubs-socisuofg.vercel.app/projects",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://clubs-socisuofg.vercel.app/projects",
       "permanent": true
     }
   ]
