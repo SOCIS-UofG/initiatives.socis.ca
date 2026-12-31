@@ -1,0 +1,7 @@
+{
+  "name": "initiatives.socis.ca",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}
